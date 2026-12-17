@@ -6,10 +6,6 @@
 3. Express (server, REST API)
 4. MongoDB (CRUD with Mongoose)
 
-## Run
-npm install
-node <folder>/<file>.js
-
 
 
 
